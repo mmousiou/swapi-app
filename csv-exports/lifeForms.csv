@@ -1,0 +1,83 @@
+Name,ExternalId__c,Gender__c,BirthYear__c,Height__c,SkinColor__c,HairColor__c,EyeColor__c,Mass__c,Homeworld__r:Hub__c:ExternalId__c,Url__c, SpeciesIds__c, SpeciesNames__c, CraftsPiloted__c, CraftsPilotedDisplayed__c
+Luke Skywalker,people_1,male,19BBY,172,fair,blond,blue,77,planets_1,https://swapi.dev/api/people/1/,,,starships_12;starships_22;vehicles_14;vehicles_30,"X-wing, Imperial shuttle, Snowspeeder, Imperial Speeder Bike"
+C-3PO,people_2,n/a,112BBY,167,gold,n/a,yellow,75,planets_1,https://swapi.dev/api/people/2/,species_2,Droid,,
+R2-D2,people_3,n/a,33BBY,96,"white, blue",n/a,red,32,planets_8,https://swapi.dev/api/people/3/,species_2,Droid,,
+Darth Vader,people_4,male,41.9BBY,202,white,none,yellow,136,planets_1,https://swapi.dev/api/people/4/,,,starships_13,TIE Advanced x1
+Leia Organa,people_5,female,19BBY,150,light,brown,brown,49,planets_2,https://swapi.dev/api/people/5/,,,vehicles_30,Imperial Speeder Bike
+Owen Lars,people_6,male,52BBY,178,light,"brown, grey",blue,120,planets_1,https://swapi.dev/api/people/6/,,,,
+Beru Whitesun lars,people_7,female,47BBY,165,light,brown,blue,75,planets_1,https://swapi.dev/api/people/7/,,,,
+R5-D4,people_8,n/a,unknown,97,"white, red",n/a,red,32,planets_1,https://swapi.dev/api/people/8/,species_2,Droid,,
+Biggs Darklighter,people_9,male,24BBY,183,light,black,brown,84,planets_1,https://swapi.dev/api/people/9/,,,starships_12,X-wing
+Obi-Wan Kenobi,people_10,male,57BBY,182,fair,"auburn, white",blue-gray,77,planets_20,https://swapi.dev/api/people/10/,,,starships_48;starships_59;starships_64;starships_65;starships_74;vehicles_38,"Jedi starfighter, Trade Federation cruiser, Naboo star skiff, Jedi Interceptor, Belbullab-22 starfighter, Tribubble bongo"
+Anakin Skywalker,people_11,male,41.9BBY,188,fair,blond,blue,84,planets_1,https://swapi.dev/api/people/11/,,,starships_39;starships_59;starships_65;vehicles_44;vehicles_46,"Naboo fighter, Trade Federation cruiser, Jedi Interceptor, Zephyr-G swoop bike, XJ-6 airspeeder"
+Wilhuff Tarkin,people_12,male,64BBY,180,fair,"auburn, grey",blue,,planets_21,https://swapi.dev/api/people/12/,,,,
+Chewbacca,people_13,male,200BBY,228,unknown,brown,blue,112,planets_14,https://swapi.dev/api/people/13/,species_3,Wookie,starships_10;starships_22;vehicles_19,"Millennium Falcon, Imperial shuttle, AT-ST"
+Han Solo,people_14,male,29BBY,180,fair,brown,brown,80,planets_22,https://swapi.dev/api/people/14/,,,starships_10;starships_22,"Millennium Falcon, Imperial shuttle"
+Greedo,people_15,male,44BBY,173,green,n/a,black,74,planets_23,https://swapi.dev/api/people/15/,species_4,Rodian,,
+Jabba Desilijic Tiure,people_16,hermaphrodite,600BBY,175,"green-tan, brown",n/a,orange,,planets_24,https://swapi.dev/api/people/16/,species_5,Hutt,,
+Wedge Antilles,people_18,male,21BBY,170,fair,brown,hazel,77,planets_22,https://swapi.dev/api/people/18/,,,starships_12;vehicles_14,"X-wing, Snowspeeder"
+Jek Tono Porkins,people_19,male,unknown,180,fair,brown,blue,110,planets_26,https://swapi.dev/api/people/19/,,,starships_12,X-wing
+Yoda,people_20,male,896BBY,66,green,white,brown,17,planets_28,https://swapi.dev/api/people/20/,species_6,"Yoda's species",,
+Palpatine,people_21,male,82BBY,170,pale,grey,yellow,75,planets_8,https://swapi.dev/api/people/21/,,,,
+Boba Fett,people_22,male,31.5BBY,183,fair,black,brown,78.2,planets_10,https://swapi.dev/api/people/22/,,,starships_21,Slave 1
+IG-88,people_23,none,15BBY,200,metal,none,red,140,planets_28,https://swapi.dev/api/people/23/,species_2,Droid,,
+Bossk,people_24,male,53BBY,190,green,none,red,113,planets_29,https://swapi.dev/api/people/24/,species_7,Trandoshan,,
+Lando Calrissian,people_25,male,31BBY,177,dark,black,brown,79,planets_30,https://swapi.dev/api/people/25/,,,starships_10,Millennium Falcon
+Lobot,people_26,male,37BBY,175,light,none,blue,79,planets_6,https://swapi.dev/api/people/26/,,,,
+Ackbar,people_27,male,41BBY,180,brown mottle,none,orange,83,planets_31,https://swapi.dev/api/people/27/,species_8,Mon Calamari,,
+Mon Mothma,people_28,female,48BBY,150,fair,auburn,blue,,planets_32,https://swapi.dev/api/people/28/,,,,
+Arvel Crynyd,people_29,male,unknown,,fair,brown,brown,,planets_28,https://swapi.dev/api/people/29/,,,starships_28,A-wing
+Wicket Systri Warrick,people_30,male,8BBY,88,brown,brown,brown,20,planets_7,https://swapi.dev/api/people/30/,species_9,Ewok,,
+Nien Nunb,people_31,male,unknown,160,grey,none,black,68,planets_33,https://swapi.dev/api/people/31/,species_10,Sullustan,starships_10,Millennium Falcon
+Qui-Gon Jinn,people_32,male,92BBY,193,fair,brown,blue,89,planets_28,https://swapi.dev/api/people/32/,,,vehicles_38,Tribubble bongo
+Nute Gunray,people_33,male,unknown,191,mottled green,none,red,90,planets_18,https://swapi.dev/api/people/33/,species_11,Neimodian,,
+Finis Valorum,people_34,male,91BBY,170,fair,blond,blue,,planets_9,https://swapi.dev/api/people/34/,,,,
+Padmé Amidala,people_35,female,46BBY,185,light,brown,brown,45,planets_8,https://swapi.dev/api/people/35/,,,starships_39;starships_49;starships_64,"Naboo fighter, H-type Nubian yacht, Naboo star skiff"
+Jar Jar Binks,people_36,male,52BBY,196,orange,none,orange,66,planets_8,https://swapi.dev/api/people/36/,species_12,Gungan,,
+Roos Tarpals,people_37,male,unknown,224,grey,none,orange,82,planets_8,https://swapi.dev/api/people/37/,species_12,Gungan,,
+Rugor Nass,people_38,male,unknown,206,green,none,orange,,planets_8,https://swapi.dev/api/people/38/,species_12,Gungan,,
+Ric Olié,people_39,male,unknown,183,fair,brown,blue,,planets_8,https://swapi.dev/api/people/39/,,,starships_40,Naboo Royal Starship
+Watto,people_40,male,unknown,137,"blue, grey",black,yellow,,planets_34,https://swapi.dev/api/people/40/,species_13,Toydarian,,
+Sebulba,people_41,male,unknown,112,"grey, red",none,orange,40,planets_35,https://swapi.dev/api/people/41/,species_14,Dug,,
+Quarsh Panaka,people_42,male,62BBY,183,dark,black,brown,,planets_8,https://swapi.dev/api/people/42/,,,,
+Shmi Skywalker,people_43,female,72BBY,163,fair,black,brown,,planets_1,https://swapi.dev/api/people/43/,,,,
+Darth Maul,people_44,male,54BBY,175,red,none,yellow,80,planets_36,https://swapi.dev/api/people/44/,species_22,Zabrak,starships_41;vehicles_42,"Scimitar, Sith speeder"
+Bib Fortuna,people_45,male,unknown,180,pale,none,pink,,planets_37,https://swapi.dev/api/people/45/,species_15,"Twi'lek",,
+Ayla Secura,people_46,female,48BBY,178,blue,none,hazel,55,planets_37,https://swapi.dev/api/people/46/,species_15,"Twi'lek",,
+Ratts Tyerel,people_47,male,unknown,79,"grey, blue",none,unknown,15,planets_38,https://swapi.dev/api/people/47/,species_16,Aleena,,
+Dud Bolt,people_48,male,unknown,94,"blue, grey",none,yellow,45,planets_39,https://swapi.dev/api/people/48/,species_17,Vulptereen,,
+Gasgano,people_49,male,unknown,122,"white, blue",none,black,,planets_40,https://swapi.dev/api/people/49/,species_18,Xexto,,
+Ben Quadinaros,people_50,male,unknown,163,"grey, green, yellow",none,orange,65,planets_41,https://swapi.dev/api/people/50/,species_19,Toong,,
+Mace Windu,people_51,male,72BBY,188,dark,none,brown,84,planets_42,https://swapi.dev/api/people/51/,,,,
+Ki-Adi-Mundi,people_52,male,92BBY,198,pale,white,yellow,82,planets_43,https://swapi.dev/api/people/52/,species_20,Cerean,,
+Kit Fisto,people_53,male,unknown,196,green,none,black,87,planets_44,https://swapi.dev/api/people/53/,species_21,Nautolan,,
+Eeth Koth,people_54,male,unknown,171,brown,black,brown,,planets_45,https://swapi.dev/api/people/54/,species_22,Zabrak,,
+Adi Gallia,people_55,female,unknown,184,dark,none,blue,50,planets_9,https://swapi.dev/api/people/55/,species_23,Tholothian,,
+Saesee Tiin,people_56,male,unknown,188,pale,none,orange,,planets_47,https://swapi.dev/api/people/56/,species_24,Iktotchi,,
+Yarael Poof,people_57,male,unknown,264,white,none,yellow,,planets_48,https://swapi.dev/api/people/57/,species_25,Quermian,,
+Plo Koon,people_58,male,22BBY,188,orange,none,black,80,planets_49,https://swapi.dev/api/people/58/,species_26,Kel Dor,starships_48,Jedi starfighter
+Mas Amedda,people_59,male,unknown,196,blue,none,blue,,planets_50,https://swapi.dev/api/people/59/,species_27,Chagrian,,
+Gregar Typho,people_60,male,unknown,185,dark,black,brown,85,planets_8,https://swapi.dev/api/people/60/,,,starships_39,Naboo fighter
+Cordé,people_61,female,unknown,157,light,brown,brown,,planets_8,https://swapi.dev/api/people/61/,,,,
+Cliegg Lars,people_62,male,82BBY,183,fair,brown,blue,,planets_1,https://swapi.dev/api/people/62/,,,,
+Poggle the Lesser,people_63,male,unknown,183,green,none,yellow,80,planets_11,https://swapi.dev/api/people/63/,species_28,Geonosian,,
+Luminara Unduli,people_64,female,58BBY,170,yellow,black,blue,56.2,planets_51,https://swapi.dev/api/people/64/,species_29,Mirialan,,
+Barriss Offee,people_65,female,40BBY,166,yellow,black,blue,50,planets_51,https://swapi.dev/api/people/65/,species_29,Mirialan,,
+Dormé,people_66,female,unknown,165,light,brown,brown,,planets_8,https://swapi.dev/api/people/66/,species_1,Human,,
+Dooku,people_67,male,102BBY,193,fair,white,brown,80,planets_52,https://swapi.dev/api/people/67/,species_1,Human,vehicles_55,Flitknot speeder
+Bail Prestor Organa,people_68,male,67BBY,191,tan,black,brown,,planets_2,https://swapi.dev/api/people/68/,species_1,Human,,
+Jango Fett,people_69,male,66BBY,183,tan,black,brown,79,planets_53,https://swapi.dev/api/people/69/,,,,
+Zam Wesell,people_70,female,unknown,168,"fair, green, yellow",blonde,yellow,55,planets_54,https://swapi.dev/api/people/70/,species_30,Clawdite,vehicles_45,Koro-2 Exodrive airspeeder
+Dexter Jettster,people_71,male,unknown,198,brown,none,yellow,102,planets_55,https://swapi.dev/api/people/71/,species_31,Besalisk,,
+Lama Su,people_72,male,unknown,229,grey,none,black,88,planets_10,https://swapi.dev/api/people/72/,species_32,Kaminoan,,
+Taun We,people_73,female,unknown,213,grey,none,black,,planets_10,https://swapi.dev/api/people/73/,species_32,Kaminoan,,
+Jocasta Nu,people_74,female,unknown,167,fair,white,blue,,planets_9,https://swapi.dev/api/people/74/,species_1,Human,,
+R4-P17,people_75,female,unknown,96,"silver, red",none,"red, blue",,planets_28,https://swapi.dev/api/people/75/,,,,
+Wat Tambor,people_76,male,unknown,193,"green, grey",none,unknown,48,planets_56,https://swapi.dev/api/people/76/,species_33,Skakoan,,
+San Hill,people_77,male,unknown,191,grey,none,gold,,planets_57,https://swapi.dev/api/people/77/,species_34,Muun,,
+Shaak Ti,people_78,female,unknown,178,"red, blue, white",none,black,57,planets_58,https://swapi.dev/api/people/78/,species_35,Togruta,,
+Grievous,people_79,male,unknown,216,"brown, white",none,"green, yellow",159,planets_59,https://swapi.dev/api/people/79/,species_36,Kaleesh,starships_74;vehicles_60,"Belbullab-22 starfighter, Tsmeu-6 personal wheel bike"
+Tarfful,people_80,male,unknown,234,brown,brown,blue,136,planets_14,https://swapi.dev/api/people/80/,species_3,Wookie,,
+Raymus Antilles,people_81,male,unknown,188,light,brown,brown,79,planets_2,https://swapi.dev/api/people/81/,,,,
+Sly Moore,people_82,female,unknown,178,pale,none,white,48,planets_60,https://swapi.dev/api/people/82/,,,,
+Tion Medon,people_83,male,unknown,206,grey,none,black,80,planets_12,https://swapi.dev/api/people/83/,species_37,"Pau'an",,
