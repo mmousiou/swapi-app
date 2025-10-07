@@ -1,0 +1,14 @@
+{
+  "name": "swapi-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "force-start": "node index.js --force --all",
+    "gen:species": "node csv-export-generators/speciesGenerator.js",
+    "gen:planets": "node csv-export-generators/planetGenerator.js",
+    "gen:crafts": "node csv-export-generators/craftGenerator.js",
+    "gen:lifeForms": "node csv-export-generators/lifeFormsGenerator.js"
+  },
+  "author": "mmousiou@gmail.com"
+}

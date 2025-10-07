@@ -1,0 +1,72 @@
+Name,ExternalId__c,Type__c,Model__c,CraftClass__c,Length__c,Manufacturer__c,CostInCredits__c,CrewCapacity__c,PassengerCapacity__c,MaxAtmosphericSpeed__c,CargoCapacity__c,Consumables__c,HyperdriveRating__c,MGLT__c,Url__c
+Sentinel-class landing craft,starships_5,Starship,Sentinel-class landing craft,landing craft,38,"Sienar Fleet Systems, Cyngus Spaceworks",240000,5,75,1000,180000,1 month,1.0,70,https://swapi.dev/api/starships/5/
+Millennium Falcon,starships_10,Starship,YT-1300 light freighter,Light freighter,34.37,Corellian Engineering Corporation,100000,4,6,1050,100000,2 months,0.5,75,https://swapi.dev/api/starships/10/
+Y-wing,starships_11,Starship,BTL Y-wing,assault starfighter,14,Koensayr Manufacturing,134999,2,0,,110,1 week,1.0,80,https://swapi.dev/api/starships/11/
+X-wing,starships_12,Starship,T-65 X-wing,Starfighter,12.5,Incom Corporation,149999,1,0,1050,110,1 week,1.0,100,https://swapi.dev/api/starships/12/
+TIE Advanced x1,starships_13,Starship,Twin Ion Engine Advanced x1,Starfighter,9.2,Sienar Fleet Systems,,1,0,1200,150,5 days,1.0,105,https://swapi.dev/api/starships/13/
+Rebel transport,starships_17,Starship,GR-75 medium transport,Medium transport,90,"Gallofree Yards, Inc.",,6,90,650,19000000,6 months,4.0,20,https://swapi.dev/api/starships/17/
+Slave 1,starships_21,Starship,Firespray-31-class patrol and attack,Patrol craft,21.5,Kuat Systems Engineering,,1,6,1000,70000,1 month,3.0,70,https://swapi.dev/api/starships/21/
+Imperial shuttle,starships_22,Starship,Lambda-class T-4a shuttle,Armed government transport,20,Sienar Fleet Systems,240000,6,20,850,80000,2 months,1.0,50,https://swapi.dev/api/starships/22/
+EF76 Nebulon-B escort frigate,starships_23,Starship,EF76 Nebulon-B escort frigate,Escort ship,300,Kuat Drive Yards,8500000,854,75,800,6000000,2 years,2.0,40,https://swapi.dev/api/starships/23/
+Calamari Cruiser,starships_27,Starship,MC80 Liberty type Star Cruiser,Star Cruiser,1200,Mon Calamari shipyards,104000000,5400,1200,,,2 years,1.0,60,https://swapi.dev/api/starships/27/
+A-wing,starships_28,Starship,RZ-1 A-wing Interceptor,Starfighter,9.6,"Alliance Underground Engineering, Incom Corporation",175000,1,0,1300,40,1 week,1.0,120,https://swapi.dev/api/starships/28/
+B-wing,starships_29,Starship,A/SF-01 B-wing starfighter,Assault Starfighter,16.9,Slayn & Korpil,220000,1,0,950,45,1 week,2.0,91,https://swapi.dev/api/starships/29/
+Republic Cruiser,starships_31,Starship,Consular-class cruiser,Space cruiser,115,Corellian Engineering Corporation,,9,16,900,,unknown,2.0,unknown,https://swapi.dev/api/starships/31/
+Droid control ship,starships_32,Starship,Lucrehulk-class Droid Control Ship,Droid control ship,3170,"Hoersch-Kessel Drive, Inc.",,175,139000,,4000000000,500 days,2.0,unknown,https://swapi.dev/api/starships/32/
+Naboo fighter,starships_39,Starship,N-1 starfighter,Starfighter,11,Theed Palace Space Vessel Engineering Corps,200000,1,0,1100,65,7 days,1.0,unknown,https://swapi.dev/api/starships/39/
+Naboo Royal Starship,starships_40,Starship,J-type 327 Nubian royal starship,yacht,76,"Theed Palace Space Vessel Engineering Corps, Nubia Star Drives",,8,,920,,unknown,1.8,unknown,https://swapi.dev/api/starships/40/
+Scimitar,starships_41,Starship,Star Courier,Space Transport,26.5,Republic Sienar Systems,55000000,1,6,1180,2500000,30 days,1.5,unknown,https://swapi.dev/api/starships/41/
+J-type diplomatic barge,starships_43,Starship,J-type diplomatic barge,Diplomatic barge,39,"Theed Palace Space Vessel Engineering Corps, Nubia Star Drives",2000000,5,10,2000,,1 year,0.7,unknown,https://swapi.dev/api/starships/43/
+AA-9 Coruscant freighter,starships_47,Starship,Botajef AA-9 Freighter-Liner,freighter,390,Botajef Shipyards,,,30000,,,unknown,unknown,unknown,https://swapi.dev/api/starships/47/
+Jedi starfighter,starships_48,Starship,Delta-7 Aethersprite-class interceptor,Starfighter,8,Kuat Systems Engineering,180000,1,0,1150,60,7 days,1.0,unknown,https://swapi.dev/api/starships/48/
+H-type Nubian yacht,starships_49,Starship,H-type Nubian yacht,yacht,47.9,Theed Palace Space Vessel Engineering Corps,,4,,8000,,unknown,0.9,unknown,https://swapi.dev/api/starships/49/
+Republic Assault ship,starships_52,Starship,Acclamator I-class assault ship,assault ship,752,Rothana Heavy Engineering,,700,16000,,11250000,2 years,0.6,unknown,https://swapi.dev/api/starships/52/
+Solar Sailer,starships_58,Starship,Punworcca 116-class interstellar sloop,yacht,15.2,Huppla Pasa Tisc Shipwrights Collective,35700,3,11,1600,240,7 days,1.5,unknown,https://swapi.dev/api/starships/58/
+Trade Federation cruiser,starships_59,Starship,Providence-class carrier/destroyer,capital ship,1088,"Rendili StarDrive, Free Dac Volunteers Engineering corps.",125000000,600,48247,1050,50000000,4 years,1.5,unknown,https://swapi.dev/api/starships/59/
+Theta-class T-2c shuttle,starships_61,Starship,Theta-class T-2c shuttle,transport,18.5,Cygnus Spaceworks,1000000,5,16,2000,50000,56 days,1.0,unknown,https://swapi.dev/api/starships/61/
+Republic attack cruiser,starships_63,Starship,Senator-class Star Destroyer,star destroyer,1137,"Kuat Drive Yards, Allanteen Six shipyards",59000000,7400,2000,975,20000000,2 years,1.0,unknown,https://swapi.dev/api/starships/63/
+Naboo star skiff,starships_64,Starship,J-type star skiff,yacht,29.2,"Theed Palace Space Vessel Engineering Corps/Nubia Star Drives, Incorporated",,3,3,1050,,unknown,0.5,unknown,https://swapi.dev/api/starships/64/
+Jedi Interceptor,starships_65,Starship,Eta-2 Actis-class light interceptor,starfighter,5.47,Kuat Systems Engineering,320000,1,0,1500,60,2 days,1.0,unknown,https://swapi.dev/api/starships/65/
+arc-170,starships_66,Starship,Aggressive Reconnaissance-170 starfighte,starfighter,14.5,"Incom Corporation, Subpro Corporation",155000,3,0,1000,110,5 days,1.0,100,https://swapi.dev/api/starships/66/
+Banking clan frigte,starships_68,Starship,Munificent-class star frigate,cruiser,825,"Hoersch-Kessel Drive, Inc, Gwori Revolutionary Industries",57000000,200,,,40000000,2 years,1.0,unknown,https://swapi.dev/api/starships/68/
+Belbullab-22 starfighter,starships_74,Starship,Belbullab-22 starfighter,starfighter,6.71,Feethan Ottraw Scalable Assemblies,168000,1,0,1100,140,7 days,6,unknown,https://swapi.dev/api/starships/74/
+V-wing,starships_75,Starship,Alpha-3 Nimbus-class V-wing starfighter,starfighter,7.9,Kuat Systems Engineering,102500,1,0,1050,60,15 hours,1.0,unknown,https://swapi.dev/api/starships/75/
+Sand Crawler,vehicles_4,Vehicle,Digger Crawler,wheeled,36.8 ,Corellia Mining Corporation,150000,46,30,30,50000,2 months,,,https://swapi.dev/api/vehicles/4/
+T-16 skyhopper,vehicles_6,Vehicle,T-16 skyhopper,repulsorcraft,10.4 ,Incom Corporation,14500,1,1,1200,50,0,,,https://swapi.dev/api/vehicles/6/
+X-34 landspeeder,vehicles_7,Vehicle,X-34 landspeeder,repulsorcraft,3.4 ,SoroSuub Corporation,10550,1,1,250,5,unknown,,,https://swapi.dev/api/vehicles/7/
+TIE/LN starfighter,vehicles_8,Vehicle,Twin Ion Engine/Ln Starfighter,starfighter,6.4,Sienar Fleet Systems,,1,0,1200,65,2 days,,,https://swapi.dev/api/vehicles/8/
+Snowspeeder,vehicles_14,Vehicle,t-47 airspeeder,airspeeder,4.5,Incom corporation,,2,0,650,10,none,,,https://swapi.dev/api/vehicles/14/
+TIE bomber,vehicles_16,Vehicle,TIE/sa bomber,space/planetary bomber,7.8,Sienar Fleet Systems,,1,0,850,,2 days,,,https://swapi.dev/api/vehicles/16/
+AT-AT,vehicles_18,Vehicle,All Terrain Armored Transport,assault walker,20,"Kuat Drive Yards, Imperial Department of Military Research",,5,40,60,1000,unknown,,,https://swapi.dev/api/vehicles/18/
+AT-ST,vehicles_19,Vehicle,All Terrain Scout Transport,walker,2,"Kuat Drive Yards, Imperial Department of Military Research",,2,0,90,200,none,,,https://swapi.dev/api/vehicles/19/
+Storm IV Twin-Pod cloud car,vehicles_20,Vehicle,Storm IV Twin-Pod,repulsorcraft,7,Bespin Motors,75000,2,0,1500,10,1 day,,,https://swapi.dev/api/vehicles/20/
+Sail barge,vehicles_24,Vehicle,Modified Luxury Sail Barge,sail barge,30,Ubrikkian Industries Custom Vehicle Division,285000,26,500,100,2000000,Live food tanks,,,https://swapi.dev/api/vehicles/24/
+Bantha-II cargo skiff,vehicles_25,Vehicle,Bantha-II,repulsorcraft cargo skiff,9.5,Ubrikkian Industries,8000,5,16,250,135000,1 day,,,https://swapi.dev/api/vehicles/25/
+TIE/IN interceptor,vehicles_26,Vehicle,Twin Ion Engine Interceptor,starfighter,9.6,Sienar Fleet Systems,,1,0,1250,75,2 days,,,https://swapi.dev/api/vehicles/26/
+Imperial Speeder Bike,vehicles_30,Vehicle,74-Z speeder bike,speeder,3,Aratech Repulsor Company,8000,1,1,360,4,1 day,,,https://swapi.dev/api/vehicles/30/
+Vulture Droid,vehicles_33,Vehicle,Vulture-class droid starfighter,starfighter,3.5,"Haor Chall Engineering, Baktoid Armor Workshop",,0,0,1200,0,none,,,https://swapi.dev/api/vehicles/33/
+Multi-Troop Transport,vehicles_34,Vehicle,Multi-Troop Transport,repulsorcraft,31,Baktoid Armor Workshop,138000,4,112,35,12000,unknown,,,https://swapi.dev/api/vehicles/34/
+Armored Assault Tank,vehicles_35,Vehicle,Armoured Assault Tank,repulsorcraft,9.75,Baktoid Armor Workshop,,4,6,55,,unknown,,,https://swapi.dev/api/vehicles/35/
+Single Trooper Aerial Platform,vehicles_36,Vehicle,Single Trooper Aerial Platform,repulsorcraft,2,Baktoid Armor Workshop,2500,1,0,400,,none,,,https://swapi.dev/api/vehicles/36/
+C-9979 landing craft,vehicles_37,Vehicle,C-9979 landing craft,landing craft,210,Haor Chall Engineering,200000,140,284,587,1800000,1 day,,,https://swapi.dev/api/vehicles/37/
+Tribubble bongo,vehicles_38,Vehicle,Tribubble bongo,submarine,15,Otoh Gunga Bongameken Cooperative,,1,2,85,1600,unknown,,,https://swapi.dev/api/vehicles/38/
+Sith speeder,vehicles_42,Vehicle,FC-20 speeder bike,speeder,1.5,Razalon,4000,1,0,180,2,unknown,,,https://swapi.dev/api/vehicles/42/
+Zephyr-G swoop bike,vehicles_44,Vehicle,Zephyr-G swoop bike,repulsorcraft,3.68,Mobquet Swoops and Speeders,5750,1,1,350,200,none,,,https://swapi.dev/api/vehicles/44/
+Koro-2 Exodrive airspeeder,vehicles_45,Vehicle,Koro-2 Exodrive airspeeder,airspeeder,6.6,Desler Gizh Outworld Mobility Corporation,,1,1,800,80,unknown,,,https://swapi.dev/api/vehicles/45/
+XJ-6 airspeeder,vehicles_46,Vehicle,XJ-6 airspeeder,airspeeder,6.23,Narglatch AirTech prefabricated kit,,1,1,720,,unknown,,,https://swapi.dev/api/vehicles/46/
+LAAT/i,vehicles_50,Vehicle,Low Altitude Assault Transport/infrantry,gunship,17.4,Rothana Heavy Engineering,,6,30,620,170,unknown,,,https://swapi.dev/api/vehicles/50/
+LAAT/c,vehicles_51,Vehicle,Low Altitude Assault Transport/carrier,gunship,28.82,Rothana Heavy Engineering,,1,0,620,40000,unknown,,,https://swapi.dev/api/vehicles/51/
+AT-TE,vehicles_53,Vehicle,All Terrain Tactical Enforcer,walker,13.2,"Rothana Heavy Engineering, Kuat Drive Yards",,6,36,60,10000,21 days,,,https://swapi.dev/api/vehicles/53/
+SPHA,vehicles_54,Vehicle,Self-Propelled Heavy Artillery,walker,140,Rothana Heavy Engineering,,25,30,35,500,7 days,,,https://swapi.dev/api/vehicles/54/
+Flitknot speeder,vehicles_55,Vehicle,Flitknot speeder,speeder,2,Huppla Pasa Tisc Shipwrights Collective,8000,1,0,634,,unknown,,,https://swapi.dev/api/vehicles/55/
+Neimoidian shuttle,vehicles_56,Vehicle,Sheathipede-class transport shuttle,transport,20,Haor Chall Engineering,,2,6,880,1000,7 days,,,https://swapi.dev/api/vehicles/56/
+Geonosian starfighter,vehicles_57,Vehicle,Nantex-class territorial defense,starfighter,9.8,Huppla Pasa Tisc Shipwrights Collective,,1,0,20000,,unknown,,,https://swapi.dev/api/vehicles/57/
+Tsmeu-6 personal wheel bike,vehicles_60,Vehicle,Tsmeu-6 personal wheel bike,wheeled walker,3.5,Z-Gomot Ternbuell Guppat Corporation,15000,1,1,330,10,none,,,https://swapi.dev/api/vehicles/60/
+Emergency Firespeeder,vehicles_62,Vehicle,Fire suppression speeder,fire suppression ship,,unknown,,2,,,,unknown,,,https://swapi.dev/api/vehicles/62/
+Droid tri-fighter,vehicles_67,Vehicle,tri-fighter,droid starfighter,5.4,"Colla Designs, Phlac-Arphocc Automata Industries",20000,1,0,1180,0,none,,,https://swapi.dev/api/vehicles/67/
+Oevvaor jet catamaran,vehicles_69,Vehicle,Oevvaor jet catamaran,airspeeder,15.1,Appazanna Engineering Works,12125,2,2,420,50,3 days,,,https://swapi.dev/api/vehicles/69/
+Raddaugh Gnasp fluttercraft,vehicles_70,Vehicle,Raddaugh Gnasp fluttercraft,air speeder,7,Appazanna Engineering Works,14750,2,0,310,20,none,,,https://swapi.dev/api/vehicles/70/
+Clone turbo tank,vehicles_71,Vehicle,HAVw A6 Juggernaut,wheeled walker,49.4,Kuat Drive Yards,350000,20,300,160,30000,20 days,,,https://swapi.dev/api/vehicles/71/
+Corporate Alliance tank droid,vehicles_72,Vehicle,NR-N99 Persuader-class droid enforcer,droid tank,10.96,Techno Union,49000,0,4,100,,none,,,https://swapi.dev/api/vehicles/72/
+Droid gunship,vehicles_73,Vehicle,HMP droid gunship,airspeeder,12.3,"Baktoid Fleet Ordnance, Haor Chall Engineering",60000,0,0,820,0,none,,,https://swapi.dev/api/vehicles/73/
+AT-RT,vehicles_76,Vehicle,All Terrain Recon Transport,walker,3.2,Kuat Drive Yards,40000,1,0,90,20,1 day,,,https://swapi.dev/api/vehicles/76/

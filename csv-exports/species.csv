@@ -1,0 +1,38 @@
+Name,ExternalId__c,Classification__c,Designation__c,AverageHeight__c,SkinColors__c,HairColors__c,EyeColors__c,AverageLifespan__c,Language__c,Homeworld__r:Hub__c:ExternalId__c,Url__c
+Human,species_1,mammal,sentient,180,"caucasian, black, asian, hispanic","blonde, brown, black, red","brown, blue, green, hazel, grey, amber",120,Galactic Basic,planets_9,https://swapi.dev/api/species/1/
+Droid,species_2,artificial,sentient,,n/a,n/a,n/a,,n/a,,https://swapi.dev/api/species/2/
+Wookie,species_3,mammal,sentient,210,gray,"black, brown","blue, green, yellow, brown, golden, red",400,Shyriiwook,planets_14,https://swapi.dev/api/species/3/
+Rodian,species_4,sentient,reptilian,170,"green, blue",n/a,black,,Galatic Basic,planets_23,https://swapi.dev/api/species/4/
+Hutt,species_5,gastropod,sentient,300,"green, brown, tan",n/a,"yellow, red",1000,Huttese,planets_24,https://swapi.dev/api/species/5/
+"Yoda's species",species_6,mammal,sentient,66,"green, yellow","brown, white","brown, green, yellow",900,Galactic basic,planets_28,https://swapi.dev/api/species/6/
+Trandoshan,species_7,reptile,sentient,200,"brown, green",none,"yellow, orange",,Dosh,planets_29,https://swapi.dev/api/species/7/
+Mon Calamari,species_8,amphibian,sentient,160,"red, blue, brown, magenta",none,yellow,,Mon Calamarian,planets_31,https://swapi.dev/api/species/8/
+Ewok,species_9,mammal,sentient,100,brown,"white, brown, black","orange, brown",,Ewokese,planets_7,https://swapi.dev/api/species/9/
+Sullustan,species_10,mammal,sentient,180,pale,none,black,,Sullutese,planets_33,https://swapi.dev/api/species/10/
+Neimodian,species_11,unknown,sentient,180,"grey, green",none,"red, pink",,Neimoidia,planets_18,https://swapi.dev/api/species/11/
+Gungan,species_12,amphibian,sentient,190,"brown, green",none,orange,,Gungan basic,planets_8,https://swapi.dev/api/species/12/
+Toydarian,species_13,mammal,sentient,120,"blue, green, grey",none,yellow,91,Toydarian,planets_34,https://swapi.dev/api/species/13/
+Dug,species_14,mammal,sentient,100,"brown, purple, grey, red",none,"yellow, blue",,Dugese,planets_35,https://swapi.dev/api/species/14/
+"Twi'lek",species_15,mammals,sentient,200,"orange, yellow, blue, green, pink, purple, tan",none,"blue, brown, orange, pink",,"Twi'leki",planets_37,https://swapi.dev/api/species/15/
+Aleena,species_16,reptile,sentient,80,"blue, gray",none,unknown,79,Aleena,planets_38,https://swapi.dev/api/species/16/
+Vulptereen,species_17,unknown,sentient,100,grey,none,yellow,,vulpterish,planets_39,https://swapi.dev/api/species/17/
+Xexto,species_18,unknown,sentient,125,"grey, yellow, purple",none,black,,Xextese,planets_40,https://swapi.dev/api/species/18/
+Toong,species_19,unknown,sentient,200,"grey, green, yellow",none,orange,,Tundan,planets_41,https://swapi.dev/api/species/19/
+Cerean,species_20,mammal,sentient,200,pale pink,"red, blond, black, white",hazel,,Cerean,planets_43,https://swapi.dev/api/species/20/
+Nautolan,species_21,amphibian,sentient,180,"green, blue, brown, red",none,black,70,Nautila,planets_44,https://swapi.dev/api/species/21/
+Zabrak,species_22,mammal,sentient,180,"pale, brown, red, orange, yellow",black,"brown, orange",,Zabraki,planets_45,https://swapi.dev/api/species/22/
+Tholothian,species_23,mammal,sentient,,dark,unknown,"blue, indigo",,unknown,planets_46,https://swapi.dev/api/species/23/
+Iktotchi,species_24,unknown,sentient,180,pink,none,orange,,Iktotchese,planets_47,https://swapi.dev/api/species/24/
+Quermian,species_25,mammal,sentient,240,white,none,yellow,86,Quermian,planets_48,https://swapi.dev/api/species/25/
+Kel Dor,species_26,unknown,sentient,180,"peach, orange, red",none,"black, silver",70,Kel Dor,planets_49,https://swapi.dev/api/species/26/
+Chagrian,species_27,amphibian,sentient,190,blue,none,blue,,Chagria,planets_50,https://swapi.dev/api/species/27/
+Geonosian,species_28,insectoid,sentient,178,"green, brown",none,"green, hazel",,Geonosian,planets_11,https://swapi.dev/api/species/28/
+Mirialan,species_29,mammal,sentient,180,"yellow, green","black, brown","blue, green, red, yellow, brown, orange",,Mirialan,planets_51,https://swapi.dev/api/species/29/
+Clawdite,species_30,reptilian,sentient,180,"green, yellow",none,yellow,70,Clawdite,planets_54,https://swapi.dev/api/species/30/
+Besalisk,species_31,amphibian,sentient,178,brown,none,yellow,75,besalisk,planets_55,https://swapi.dev/api/species/31/
+Kaminoan,species_32,amphibian,sentient,220,"grey, blue",none,black,80,Kaminoan,planets_10,https://swapi.dev/api/species/32/
+Skakoan,species_33,mammal,sentient,,"grey, green",none,unknown,,Skakoan,planets_56,https://swapi.dev/api/species/33/
+Muun,species_34,mammal,sentient,190,"grey, white",none,black,100,Muun,planets_57,https://swapi.dev/api/species/34/
+Togruta,species_35,mammal,sentient,180,"red, white, orange, yellow, green, blue",none,"red, orange, yellow, green, blue, black",94,Togruti,planets_58,https://swapi.dev/api/species/35/
+Kaleesh,species_36,reptile,sentient,170,"brown, orange, tan",none,yellow,80,Kaleesh,planets_59,https://swapi.dev/api/species/36/
+"Pau'an",species_37,mammal,sentient,190,grey,none,black,700,Utapese,planets_12,https://swapi.dev/api/species/37/
